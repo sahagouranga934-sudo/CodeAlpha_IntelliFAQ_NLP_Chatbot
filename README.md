@@ -42,6 +42,16 @@ User Query → Knowledge Retrieval → LLM Processing → Response Generation
 * Advanced analytics dashboard
 * File upload and document-based Q&A
 
+
+
+## 🚀 Live Demo
+
+Experience IntelliFAQ in action:
+
+👉 https://udify.app/chat/a113WqbvblxKF224
+
+
+
 ## Author
 
 Gouranga Saha
